@@ -1,5 +1,9 @@
+#dependences 
+
 node_modules/
 
 dist/
 
 build/
+
+.gitignore
