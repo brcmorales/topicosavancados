@@ -1,16 +1,23 @@
 # Validador de chamados de suporte | Testes automatizados
 
-**Projeto acadêmico | JavaScript, qualidade de software e integração contínua**
+**Projeto acadêmico | JavaScript · Node.js · Jest · GitHub Actions**
+
+[![CI](https://github.com/brcmorales/topicosavancados/actions/workflows/ci-cd.yaml/badge.svg?branch=main)](https://github.com/brcmorales/topicosavancados/actions/workflows/ci-cd.yaml)
 
 Exercício para validar o título de um chamado de suporte de TI antes de seu processamento. O foco é transformar uma regra simples de negócio em cenários verificáveis, incluindo entradas inválidas.
 
-**Stack:** JavaScript · Node.js · Jest · GitHub Actions
-
-## O que foi implementado
+## Visão rápida
 
 - Função de validação em [src/validator.js](src/validator.js): títulos preenchidos retornam `true`; vazios ou compostos apenas por espaços lançam erro.
 - Três testes unitários em [src/validator.test.js](src/validator.test.js).
 - Workflow de integração contínua em [.github/workflows/ci-cd.yaml](.github/workflows/ci-cd.yaml).
+
+## Arquitetura
+
+```text
+Título do chamado → validator.js → válido ou erro
+                       └── validator.test.js (Jest)
+```
 
 ## Executar
 
